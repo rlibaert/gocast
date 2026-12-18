@@ -3,7 +3,7 @@ module github.com/rlibaert/gocast
 go 1.26.0
 
 require (
-	github.com/VictoriaMetrics/metrics v1.45.0
+	github.com/VictoriaMetrics/metrics v1.45.1
 	github.com/datarhei/gosrt v0.13.0
 	github.com/stretchr/testify v1.12.1
 )
