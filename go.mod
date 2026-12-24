@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/VictoriaMetrics/metrics v1.45.1
-	github.com/datarhei/gosrt v0.14.0
+	github.com/datarhei/gosrt v0.15.0
 	github.com/stretchr/testify v1.12.1
 )
 
