@@ -20,6 +20,8 @@ github.com/datarhei/gosrt v0.15.0 h1:9JtL6nbYuH0SiFr+w4SPN8SBisXqt+74WoZm4mqIQ48
 github.com/datarhei/gosrt v0.15.0/go.mod h1:KcSQcBYo0njTRDAXDRsUv+3/oFes5CiNE/b5Nkb24EY=
 github.com/datarhei/gosrt v0.16.0 h1:oWgzPsWJhUNGo0QtSYqP9IHA/U8Gflp5nuJXffsfebs=
 github.com/datarhei/gosrt v0.16.0/go.mod h1:KcSQcBYo0njTRDAXDRsUv+3/oFes5CiNE/b5Nkb24EY=
+github.com/datarhei/gosrt v0.17.0 h1:qX+sg95a9wFqw6P6DfmOnZXxnCdLp0zeWg1VTpFVAQg=
+github.com/datarhei/gosrt v0.17.0/go.mod h1:KcSQcBYo0njTRDAXDRsUv+3/oFes5CiNE/b5Nkb24EY=
 github.com/stretchr/objx v0.5.3 h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=
 github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+QYS+U0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
